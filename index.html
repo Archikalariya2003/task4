@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home - Multi-Page Website</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to Our Website</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Welcome Home</h2>
+        <p>
+            Welcome to our multi-page website! This is the home page where you can learn about our website and navigate through different sections.
+        </p>
+        <p>
+            This website demonstrates best practices for building a simple yet functional multi-page website using HTML, CSS, and proper navigation structure. 
+            Each page maintains consistent styling and layout for a seamless user experience.
+        </p>
+
+        <h3 style="color: #667eea; margin-top: 2rem; margin-bottom: 1rem;">Key Features:</h3>
+        <ul>
+            <li><strong>Multi-Page Structure:</strong> Navigate between different pages using the navigation menu</li>
+            <li><strong>Consistent Styling:</strong> All pages use the same CSS stylesheet for uniform appearance</li>
+            <li><strong>Active Navigation:</strong> The current page is highlighted in the navigation menu</li>
+            <li><strong>Responsive Design:</strong> The website adapts to different screen sizes</li>
+            <li><strong>Clean Layout:</strong> Organized folder structure for better scalability</li>
+        </ul>
+
+        <h3 style="color: #667eea; margin-top: 2rem; margin-bottom: 1rem;">Getting Started:</h3>
+        <p>Use the navigation menu above to explore the different sections of our website:</p>
+        <ul>
+            <li><strong>Home:</strong> You are here! Learn about the website</li>
+            <li><strong>About:</strong> Discover more information about us</li>
+            <li><strong>Contact:</strong> Get in touch with us through our contact form</li>
+        </ul>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Multi-Page Website. All rights reserved.</p>
+        <p>Built with HTML, CSS, and best practices in web development.</p>
+    </footer>
+
+    <script>
+        // Script to highlight active navigation link
+        document.addEventListener('DOMContentLoaded', function() {
+            const currentPage = window.location.pathname.split('/').pop() || 'index.html';
+            const navLinks = document.querySelectorAll('nav a');
+            
+            navLinks.forEach(link => {
+                const href = link.getAttribute('href');
+                if (href === currentPage) {
+                    link.classList.add('active');
+                } else {
+                    link.classList.remove('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

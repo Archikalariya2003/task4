@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Multi-Page Website</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <h1>Welcome to Our Website</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html" class="active">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>About Us</h2>
+        <p>
+            Welcome to our About page! Here you can learn more about our website, its purpose, and what we aim to achieve.
+        </p>
+
+        <h3 style="color: #667eea; margin-top: 2rem; margin-bottom: 1rem;">Our Mission</h3>
+        <p>
+            Our mission is to provide a clean, organized, and scalable web presence that demonstrates modern web development best practices. 
+            We believe in creating websites that are not only visually appealing but also functional and user-friendly.
+        </p>
+
+        <h3 style="color: #667eea; margin-top: 2rem; margin-bottom: 1rem;">Our Values</h3>
+        <ul>
+            <li><strong>Quality:</strong> We prioritize high-quality code and design</li>
+            <li><strong>User Experience:</strong> We focus on creating intuitive and seamless user experiences</li>
+            <li><strong>Scalability:</strong> Our solutions are designed to grow with your needs</li>
+            <li><strong>Accessibility:</strong> We ensure our websites are accessible to all users</li>
+            <li><strong>Best Practices:</strong> We follow industry standards and best practices</li>
+        </ul>
+
+        <h3 style="color: #667eea; margin-top: 2rem; margin-bottom: 1rem;">What We Do</h3>
+        <p>
+            We specialize in creating multi-page websites that are:
+        </p>
+        <ul>
+            <li>Responsive and mobile-friendly</li>
+            <li>Search engine optimized (SEO)</li>
+            <li>Fast-loading and efficient</li>
+            <li>Easy to navigate and maintain</li>
+            <li>Visually appealing with modern design</li>
+        </ul>
+
+        <h3 style="color: #667eea; margin-top: 2rem; margin-bottom: 1rem;">Website Structure</h3>
+        <p>
+            This website is organized as follows:
+        </p>
+        <ul>
+            <li><strong>Root Folder:</strong> Contains all HTML files (index.html, about.html, contact.html)</li>
+            <li><strong>CSS Folder:</strong> Contains the shared stylesheet (styles.css)</li>
+            <li><strong>Images Folder:</strong> Reserved for images and media assets</li>
+        </ul>
+        <p>
+            This modular approach ensures scalability and makes it easy to add new pages or features in the future.
+        </p>
+
+        <h3 style="color: #667eea; margin-top: 2rem; margin-bottom: 1rem;">Technology Stack</h3>
+        <p>
+            This website is built using:
+        </p>
+        <ul>
+            <li><strong>HTML5:</strong> For semantic and structured content</li>
+            <li><strong>CSS3:</strong> For styling and responsive design</li>
+            <li><strong>Vanilla JavaScript:</strong> For dynamic active navigation highlighting</li>
+        </ul>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Multi-Page Website. All rights reserved.</p>
+        <p>Built with HTML, CSS, and best practices in web development.</p>
+    </footer>
+
+    <script>
+        // Script to highlight active navigation link
+        document.addEventListener('DOMContentLoaded', function() {
+            const currentPage = window.location.pathname.split('/').pop() || 'index.html';
+            const navLinks = document.querySelectorAll('nav a');
+            
+            navLinks.forEach(link => {
+                const href = link.getAttribute('href');
+                if (href === currentPage) {
+                    link.classList.add('active');
+                } else {
+                    link.classList.remove('active');
+                }
+            });
+        });
+    </script>
+</body>
+</html>
